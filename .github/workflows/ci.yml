@@ -56,7 +56,7 @@ jobs:
             --mode tree "$LMMG_PUBLIC_TREE"
 
       - name: Set up ROS build tooling
-        uses: ros-tooling/setup-ros@649ef6bcd696da05bc27ceb3fab69d810c0daeab # 0.7.19
+        uses: ros-tooling/setup-ros@2d60e14bc521d89ecbf9b5a9703159fdae7b993e # 0.7.22
 
       - name: Install and verify declared dependencies
         run: |
